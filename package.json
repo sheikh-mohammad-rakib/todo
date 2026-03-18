@@ -12,7 +12,7 @@
     "prisma:dbpush": "prisma db push"
   },
   "dependencies": {
-    "next": "16.1.6",
+    "next": "16.1.7",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "@prisma/client": "^5.13.0"
